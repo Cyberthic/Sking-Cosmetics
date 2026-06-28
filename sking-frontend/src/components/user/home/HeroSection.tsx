@@ -17,7 +17,8 @@ interface Slide {
 
 const slides: Slide[] = [
     {
-        video: "/sking/sking-video.mp4",
+        // video: "/sking/sking-video.mp4",
+        video: "/sking/WhatsApp Video 2026-06-25 at 5.42.30 PM.mp4",
         image: "/sking/sking-bg-2.webp",
         title: "Discover Your Beauty",
         subtitle: "Shop the Best Beauty Products Online",
